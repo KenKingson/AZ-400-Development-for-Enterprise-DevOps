@@ -36,3 +36,5 @@ The AZ-400 certification focuses on designing and implementing DevOps practices 
 ## License
 
 This repository is for educational purposes.
+
+New tests
